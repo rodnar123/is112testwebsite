@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="WantokPay — Modern fintech for Papua New Guinea SMEs. Fast payments, smart invoicing, digital wallets and instant Kina transfers." />
+<title>WantokPay — Fintech for PNG SMEs</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- Animated background -->
+<div class="bg-orbs" aria-hidden="true">
+  <span class="orb orb-1"></span>
+  <span class="orb orb-2"></span>
+  <span class="orb orb-3"></span>
+  <div class="grid-overlay"></div>
+</div>
+
+<!-- Navbar -->
+<header class="nav" id="nav">
+  <div class="container nav-inner">
+    <a href="#home" class="brand">
+      <span class="brand-mark">
+        <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true">
+          <defs>
+            <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+              <stop offset="0%" stop-color="#ffd23f"/>
+              <stop offset="100%" stop-color="#ff5f6d"/>
+            </linearGradient>
+          </defs>
+          <path d="M4 24 L12 6 L16 18 L20 6 L28 24 Z" fill="url(#bg)"/>
+        </svg>
+      </span>
+      <span class="brand-name">Wantok<span class="accent">Pay</span></span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#features">Features</a>
+      <a href="#how">How it works</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="#contact" class="btn btn-ghost">Sign in</a>
+      <a href="#contact" class="btn btn-primary">Get started</a>
+    </div>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- Hero -->
+<section class="hero" id="home">
+  <div class="container hero-grid">
+    <div class="hero-copy reveal">
+      <span class="pill">
+        <span class="pulse"></span> Built in Papua New Guinea 🇵🇬
+      </span>
+      <h1 class="headline">
+        The fintech engine for <span class="gradient-text">PNG's small businesses</span>.
+      </h1>
+      <p class="lede">
+        Accept payments, send invoices, and move Kina across the country in seconds.
+        WantokPay is the modern wallet, POS and business banking layer built for SMEs from Port Moresby to Lae.
+      </p>
+      <div class="hero-actions">
+        <a href="#contact" class="btn btn-primary btn-lg">
+          Start free
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#how" class="btn btn-ghost btn-lg">See how it works</a>
+      </div>
+      <ul class="hero-stats">
+        <li><strong data-count="4200">0</strong><span>SMEs onboard</span></li>
+        <li><strong data-count="18">0</strong><span>Provinces served</span></li>
+        <li><strong data-count="99" data-suffix="%">0</strong><span>Uptime SLA</span></li>
+      </ul>
+    </div>
+
+    <!-- Floating phone / dashboard mock -->
+    <div class="hero-visual reveal">
+      <div class="phone tilt">
+        <div class="phone-notch"></div>
+        <div class="phone-screen">
+          <div class="card-balance">
+            <span class="label">Available balance</span>
+            <span class="amount">K <em id="balance">128,540</em>.<span>00</span></span>
+            <div class="card-foot">
+              <span class="chip up">▲ 12.4% this week</span>
+              <span class="acct">•••• 4421</span>
+            </div>
+          </div>
+
+          <div class="quick-actions">
+            <button><span>↗</span>Send</button>
+            <button><span>↘</span>Receive</button>
+            <button><span>＋</span>Top up</button>
+            <button><span>⌁</span>Pay</button>
+          </div>
+
+          <div class="tx-list">
+            <div class="tx-row">
+              <span class="tx-icon green">↘</span>
+              <div class="tx-meta"><b>Mama Lucy Trading</b><small>Invoice #INV-238</small></div>
+              <span class="tx-amt up">+K 2,400</span>
+            </div>
+            <div class="tx-row">
+              <span class="tx-icon">↗</span>
+              <div class="tx-meta"><b>PNG Power Ltd</b><small>Utility</small></div>
+              <span class="tx-amt">-K 312.50</span>
+            </div>
+            <div class="tx-row">
+              <span class="tx-icon">↗</span>
+              <div class="tx-meta"><b>Payroll • 14 staff</b><small>Auto run</small></div>
+              <span class="tx-amt">-K 18,900</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="floating-card f-card-1">
+        <div class="dot"></div>
+        <div>
+          <small>Settled</small>
+          <b>K 4,820 received</b>
+        </div>
+      </div>
+      <div class="floating-card f-card-2">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+        <div>
+          <small>Invoice paid</small>
+          <b>Niugini Coffee Co.</b>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="logo-strip reveal">
+    <span>Trusted by SMEs across PNG</span>
+    <div class="logos">
+      <span>NIUGINI MART</span>
+      <span>HIGHLANDS COFFEE</span>
+      <span>LAE LOGISTICS</span>
+      <span>MOMASE TRADERS</span>
+      <span>POM TECH HUB</span>
+      <span>MADANG FRESH</span>
+    </div>
+  </div>
+</section>
+
+<!-- Features -->
+<section class="section" id="features">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Features</span>
+      <h2>Everything your SME needs to <span class="gradient-text">get paid faster</span>.</h2>
+      <p>One platform for collections, payouts, invoicing, payroll and reporting — designed for the realities of doing business in Papua New Guinea.</p>
+    </div>
+
+    <div class="feature-grid">
+      <article class="feature reveal">
+        <div class="f-icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="2"/><path d="M2 10h20M6 14h4"/></svg></div>
+        <h3>Smart Wallet</h3>
+        <p>Multi-currency Kina wallet with instant transfers between WantokPay accounts — 24/7, including weekends.</p>
+      </article>
+
+      <article class="feature reveal">
+        <div class="f-icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h7v7H3zM14 3h7v7h-7zM14 14h7v7h-7zM3 14h7v7H3z"/></svg></div>
+        <h3>QR & Tap to Pay</h3>
+        <p>Turn any phone into a POS. Accept QR, tap-to-pay and card payments without expensive hardware.</p>
+      </article>
+
+      <article class="feature reveal">
+        <div class="f-icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 13h6M9 17h6"/></svg></div>
+        <h3>Invoicing</h3>
+        <p>Send branded invoices via SMS or email with a single pay link. Get notified the moment they're settled.</p>
+      </article>
+
+      <article class="feature reveal">
+        <div class="f-icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="7" r="4"/><path d="M3 21v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2M16 3.13a4 4 0 0 1 0 7.75M22 21v-2a4 4 0 0 0-3-3.87"/></svg></div>
+        <h3>Payroll</h3>
+        <p>Pay your whole team in one click. Auto-calculate tax and superannuation in compliance with IRC PNG.</p>
+      </article>
+
+      <article class="feature reveal">
+        <div class="f-icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 14l4-4 4 4 6-6"/></svg></div>
+        <h3>Live Insights</h3>
+        <p>Real-time dashboards for cashflow, top customers, outstanding receivables and growth signals.</p>
+      </article>
+
+      <article class="feature reveal">
+        <div class="f-icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+        <h3>Bank-grade security</h3>
+        <p>End-to-end encryption, biometric auth and BPNG-aligned compliance protect every Kina that moves.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- How it works -->
+<section class="section section-alt" id="how">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">How it works</span>
+      <h2>Three steps. <span class="gradient-text">No queues, no paper.</span></h2>
+    </div>
+
+    <ol class="steps">
+      <li class="reveal">
+        <span class="step-num">01</span>
+        <h3>Sign up in 5 minutes</h3>
+        <p>Verify your business with IPA documents and a photo ID — fully digital, fully remote.</p>
+      </li>
+      <li class="reveal">
+        <span class="step-num">02</span>
+        <h3>Plug in your tools</h3>
+        <p>Connect your bank, POS, accounting and storefront. WantokPay reconciles automatically.</p>
+      </li>
+      <li class="reveal">
+        <span class="step-num">03</span>
+        <h3>Get paid, pay out</h3>
+        <p>Accept payments anywhere in PNG, settle into your bank, and pay suppliers and staff in one tap.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- Pricing -->
+<section class="section" id="pricing">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Pricing</span>
+      <h2>Simple plans for every <span class="gradient-text">stage of growth</span>.</h2>
+      <p>No hidden fees. Cancel anytime. All prices in Kina.</p>
+    </div>
+
+    <div class="pricing-grid">
+      <article class="price-card reveal">
+        <h3>Starter</h3>
+        <p class="muted">For solo traders and tukshops</p>
+        <div class="price"><span>K</span>0<small>/month</small></div>
+        <ul>
+          <li>✓ Wallet & QR payments</li>
+          <li>✓ 20 free invoices / month</li>
+          <li>✓ 1.9% per transaction</li>
+          <li>✓ Mobile app</li>
+        </ul>
+        <a href="#contact" class="btn btn-ghost btn-block">Start free</a>
+      </article>
+
+      <article class="price-card featured reveal">
+        <span class="ribbon">Most popular</span>
+        <h3>Business</h3>
+        <p class="muted">For growing SMEs in PNG</p>
+        <div class="price"><span>K</span>149<small>/month</small></div>
+        <ul>
+          <li>✓ Everything in Starter</li>
+          <li>✓ Unlimited invoicing</li>
+          <li>✓ Payroll for up to 25 staff</li>
+          <li>✓ 1.4% per transaction</li>
+          <li>✓ Priority support</li>
+        </ul>
+        <a href="#contact" class="btn btn-primary btn-block">Get Business</a>
+      </article>
+
+      <article class="price-card reveal">
+        <h3>Enterprise</h3>
+        <p class="muted">For corporates & co-operatives</p>
+        <div class="price">Custom</div>
+        <ul>
+          <li>✓ Volume pricing</li>
+          <li>✓ API & ERP integrations</li>
+          <li>✓ Dedicated account manager</li>
+          <li>✓ Multi-branch dashboard</li>
+        </ul>
+        <a href="#contact" class="btn btn-ghost btn-block">Talk to sales</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- About -->
+<section class="section section-alt" id="about">
+  <div class="container about-grid">
+    <div class="reveal">
+      <span class="eyebrow">About WantokPay</span>
+      <h2>Built in PNG, for PNG.</h2>
+      <p>Our team of engineers, designers and bankers — many trained at PNG University of Technology in Lae — set out to fix one thing: make money move as fast as PNG's hard-working SMEs do.</p>
+      <p>From haus kai owners in Goroka to logistics operators in Lae, we believe wantok runs on trust, and trust runs on tools that just work.</p>
+      <div class="kpis">
+        <div><b>K 1.2B+</b><small>processed annually</small></div>
+        <div><b>22</b><small>local engineers</small></div>
+        <div><b>4.8★</b><small>app store rating</small></div>
+      </div>
+    </div>
+    <div class="about-visual reveal">
+      <div class="glass-card">
+        <h4>Our mission</h4>
+        <p>Empower every Papua New Guinean business to thrive in the digital economy — without leaving anyone behind.</p>
+        <div class="badges">
+          <span>BPNG aligned</span>
+          <span>ISO 27001</span>
+          <span>PCI DSS</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section class="section" id="contact">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Contact</span>
+      <h2>Come talk story with us in <span class="gradient-text">Lae</span>.</h2>
+      <p>Our HQ sits right next to the PNG University of Technology campus.</p>
+    </div>
+
+    <div class="contact-grid">
+      <form class="contact-form reveal" id="contactForm" novalidate>
+        <div class="row">
+          <label>
+            <span>Full name</span>
+            <input type="text" name="name" required placeholder="John Kila" />
+          </label>
+          <label>
+            <span>Business email</span>
+            <input type="email" name="email" required placeholder="you@business.com.pg" />
+          </label>
+        </div>
+        <label>
+          <span>Business name</span>
+          <input type="text" name="business" placeholder="Niugini Coffee Co." />
+        </label>
+        <label>
+          <span>How can we help?</span>
+          <textarea name="message" rows="5" required placeholder="Tell us about your business..."></textarea>
+        </label>
+        <button class="btn btn-primary btn-lg" type="submit">
+          Send message
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+        </button>
+        <p class="form-status" id="formStatus" aria-live="polite"></p>
+      </form>
+
+      <aside class="contact-info reveal">
+        <div class="info-block">
+          <h4>Visit us</h4>
+          <p>WantokPay HQ<br/>Taraka, Lae 411<br/>Morobe Province, Papua New Guinea</p>
+        </div>
+        <div class="info-block">
+          <h4>Talk to us</h4>
+          <p>+675 472 1234<br/>hello@wantokpay.pg</p>
+        </div>
+        <div class="info-block">
+          <h4>Hours</h4>
+          <p>Mon – Fri · 8am – 6pm PGT<br/>Support 24/7 in-app</p>
+        </div>
+      </aside>
+    </div>
+
+    <div class="map-wrap reveal">
+      <iframe
+        title="WantokPay HQ next to PNG University of Technology, Lae"
+        src="https://www.google.com/maps?q=Papua+New+Guinea+University+of+Technology,+Lae&output=embed"
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        allowfullscreen></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="container footer-grid">
+    <div>
+      <a href="#home" class="brand">
+        <span class="brand-name">Wantok<span class="accent">Pay</span></span>
+      </a>
+      <p class="muted">Fintech for Papua New Guinea SMEs.</p>
+    </div>
+    <div>
+      <h5>Product</h5>
+      <a href="#features">Features</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#how">How it works</a>
+    </div>
+    <div>
+      <h5>Company</h5>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <a href="#">Careers</a>
+    </div>
+    <div>
+      <h5>Legal</h5>
+      <a href="#">Terms</a>
+      <a href="#">Privacy</a>
+      <a href="#">Security</a>
+    </div>
+  </div>
+  <div class="container foot-bottom">
+    <small>© <span id="year"></span> WantokPay PNG Ltd. All rights reserved.</small>
+    <small>Made with ❤️ in Lae, PNG</small>
+  </div>
+</footer>
+
+<a href="#home" class="to-top" id="toTop" aria-label="Back to top">↑</a>
+
+<script src="script.js"></script>
+</body>
+</html>
